@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://yi2ejge4w4cc"]
+
+[ext_resource type="Script" uid="uid://c6ba827coc127" path="res://terrain.gd" id="1_wtcfe"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wtcfe"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Terrain" type="Node2D" parent="."]
+script = ExtResource("1_wtcfe")
+noise = SubResource("FastNoiseLite_wtcfe")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
